@@ -77,3 +77,21 @@ footprint is `johnson:DFPlayer_mini`. The clock projects map the legacy `Johnson
 symbol nickname to this same library and `johnson` to
 `KiCad_Library/footprints.pretty`. The import reports above describe the initial
 import; subsequent edits are tracked in Git history.
+
+## U8 / L2 footprint origins
+
+The shared `VSON-10-HR-DLA` (clock U8) and `Murata_201612E` (clock L2)
+footprint origins are at the center of their F.Fab body outlines. Geometry was
+translated uniformly; pad numbers, sizes, orientations, layers, and relative
+spacing are unchanged. KiCad 9.0.7 loaded both corrected footprints and verified
+all 12 pads.
+
+| Footprint | Old body center, front-side local coordinates (mm) | New body center |
+| --- | --- | --- |
+| `VSON-10-HR-DLA` | `(0.02, -2.002949)` | `(0, 0)` |
+| `Murata_201612E` | `(0, -1.3)` | `(0, 0)` |
+
+Existing boards with the old origin need placement compensation when updating
+these footprints from the library. Account for footprint rotation and board
+side, preserve absolute pad coordinates, and check routing/DRC afterward.
+This library edit does not update or move components on existing boards.

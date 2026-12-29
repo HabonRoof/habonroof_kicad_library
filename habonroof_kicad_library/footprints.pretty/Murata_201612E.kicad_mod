@@ -4,7 +4,7 @@
 	(generator_version "9.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
-		(at 0 -3.5 0)
+		(at 0 -2.2 0)
 		(unlocked yes)
 		(layer "F.SilkS")
 		(uuid "371df9a8-c2d3-452e-8836-ad5b7342b33d")
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "Murata_201612E"
-		(at 0 0.85 0)
+		(at 0 2.15 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(uuid "6df4d65b-4d4a-43bf-8b96-5ef66b7fb11b")
@@ -28,7 +28,7 @@
 		)
 	)
 	(property "Datasheet" ""
-		(at 0 0 0)
+		(at 0 1.3 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
@@ -41,7 +41,7 @@
 		)
 	)
 	(property "Description" ""
-		(at 0 0 0)
+		(at 0 1.3 0)
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
@@ -55,8 +55,8 @@
 	)
 	(attr board_only exclude_from_pos_files exclude_from_bom)
 	(fp_line
-		(start -1.2 -2.66)
-		(end 1.2 -2.66)
+		(start -1.2 -1.36)
+		(end 1.2 -1.36)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -65,8 +65,8 @@
 		(uuid "bf479808-1853-4555-8065-f75222578b68")
 	)
 	(fp_line
-		(start 1.2 0.06)
-		(end -1.2 0.06)
+		(start 1.2 1.36)
+		(end -1.2 1.36)
 		(stroke
 			(width 0.12)
 			(type solid)
@@ -75,8 +75,8 @@
 		(uuid "f4eac9b8-00ac-49e8-aad7-a2dc5b5347f0")
 	)
 	(fp_line
-		(start -1.4 -2.5)
-		(end 1.4 -2.5)
+		(start -1.4 -1.2)
+		(end 1.4 -1.2)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -85,8 +85,8 @@
 		(uuid "29b1cf88-3923-4fc7-a106-484993387466")
 	)
 	(fp_line
-		(start -1.4 -0.1)
-		(end -1.4 -2.5)
+		(start -1.4 1.2)
+		(end -1.4 -1.2)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -95,8 +95,8 @@
 		(uuid "0ef4d9ac-f6dd-4587-8a86-703c62e46ab8")
 	)
 	(fp_line
-		(start 1.4 -2.5)
-		(end 1.4 -0.1)
+		(start 1.4 -1.2)
+		(end 1.4 1.2)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -105,8 +105,8 @@
 		(uuid "b0bfdbb4-c695-4cf9-9f3a-a7f164259559")
 	)
 	(fp_line
-		(start 1.4 -0.1)
-		(end -1.4 -0.1)
+		(start 1.4 1.2)
+		(end -1.4 1.2)
 		(stroke
 			(width 0.05)
 			(type solid)
@@ -115,8 +115,8 @@
 		(uuid "b397fb0f-c1c1-416e-a0e3-4c942de263e4")
 	)
 	(fp_rect
-		(start -1.25 -2.3)
-		(end 1.25 -0.3)
+		(start -1.25 -1)
+		(end 1.25 1)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -126,7 +126,7 @@
 		(uuid "c4bd13d7-fd16-4e36-987b-2000e3d0847f")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 -1.3 0)
+		(at 0 0 0)
 		(layer "F.Fab")
 		(uuid "7a6d4265-c31e-44ef-832b-46e9e6c92d9c")
 		(effects
@@ -137,14 +137,14 @@
 		)
 	)
 	(pad "1" smd roundrect
-		(at -0.8 -1.3)
+		(at -0.8 0)
 		(size 0.8 1.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.208333)
 		(uuid "10ed1bfa-8e95-4dc2-bf7f-c7340d4c4dfd")
 	)
 	(pad "2" smd roundrect
-		(at 0.8 -1.3)
+		(at 0.8 0)
 		(size 0.8 1.8)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.208333)
