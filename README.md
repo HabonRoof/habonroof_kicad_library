@@ -37,9 +37,11 @@ contents share LFS objects even when retained at multiple paths.
 
 ## KiCad configuration
 
-This import does not change the user's global library tables or the hardware
-projects' library tables. To use this copy, register the desired `.kicad_sym`
-files and `.pretty` directories in KiCad's Manage Symbol/Footprint Libraries.
+The `nixietube_clock` repository supplies project-specific library tables that
+reference this repository as a sibling checkout. Open the clock `.kicad_pro`
+files to use those tables; no global table changes are needed. Other projects
+can register the desired `.kicad_sym` files and `.pretty` directories in KiCad's
+Manage Symbol/Footprint Libraries.
 Keep the original library nicknames used by existing designs. In particular,
 `habonroof_kicad_library` and `KiCad_Library` point to their respective
 `footprints.pretty` directories; the legacy `mynixies`, `nixiemisc`, and
@@ -65,3 +67,13 @@ Known issue: both copies of `LED_5730` reference
 `${KIPRJMOD}/lib/3d/LED_5730.wrl`, which is absent from the source libraries and
 this project. The footprints remain usable, but that model cannot be displayed
 until the missing file is supplied or its model reference is replaced.
+
+## Shared clock-project symbols
+
+`habonroof_kicad_library/Johnson_Symbol_Lib.kicad_sym` also contains
+`DFPlayer_Mini`, recovered from the embedded `Johnson:DFPlayer_Mini` symbol in
+`nixietube_clock/hardware/main_board_v092/main_board.kicad_sch`. Its default
+footprint is `johnson:DFPlayer_mini`. The clock projects map the legacy `Johnson`
+symbol nickname to this same library and `johnson` to
+`KiCad_Library/footprints.pretty`. The import reports above describe the initial
+import; subsequent edits are tracked in Git history.
